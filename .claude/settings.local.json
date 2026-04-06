@@ -12,7 +12,10 @@
       "Bash(dotnet test:*)",
       "Bash(dotnet restore:*)",
       "Bash(dotnet format:*)",
-      "Bash(dotnet run:*)"
+      "Bash(dotnet run:*)",
+      "Bash(git -C /Users/Personal/Documents/YukiWeb ls-files obj/)",
+      "Bash(git -C /Users/Personal/Documents/YukiWeb ls-files bin/)",
+      "Bash(git rm:*)"
     ]
   }
 }
