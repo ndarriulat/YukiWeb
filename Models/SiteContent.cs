@@ -11,6 +11,7 @@ public record SiteContent(
     VideoContent Video,
     List<ExperienceItem> Experience,
     LeadershipContent Leadership,
+    RecommendationsContent Recommendations,
     CvContent Cv,
     ContactContent Contact
 );
@@ -43,6 +44,9 @@ public record ExperienceItem(
 
 public record LeadershipContent(string Headline, string Intro, List<LeadershipBehavior> Behaviors, string Closing);
 public record LeadershipBehavior(string Heading, string Body);
+
+public record RecommendationsContent(string Headline, List<Recommendation> Items);
+public record Recommendation(string Role, string Relationship, string Quote, string? QuoteTranslation = null);
 
 public record CvContent(string Headline, string Body, string FileName, string ButtonLabel);
 

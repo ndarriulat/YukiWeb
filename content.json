@@ -9,12 +9,13 @@
   "nav": {
     "brand": "Nicolás Darriulat",
     "links": [
-      { "label": "Why Yuki",    "href": "#why-yuki" },
-      { "label": "Experience",  "href": "#experience" },
-      { "label": "Leadership",  "href": "#leadership" },
-      { "label": "Video",       "href": "#video" },
-      { "label": "CV",          "href": "#cv" },
-      { "label": "Contact",     "href": "#contact" }
+      { "label": "Why Yuki",        "href": "#why-yuki" },
+      { "label": "Video",           "href": "#video" },
+      { "label": "Experience",      "href": "#experience" },
+      { "label": "Leadership",      "href": "#leadership" },
+      { "label": "Recommendations", "href": "#recommendations" },
+      { "label": "CV",              "href": "#cv" },
+      { "label": "Contact",         "href": "#contact" }
     ]
   },
 
@@ -78,7 +79,7 @@
 
   "video": {
     "headline": "A short introduction",
-    "embedUrl": null,
+    "embedUrl": "https://www.loom.com/embed/b0f413a058714a3ba2f8c2c82c2ed89f",
     "placeholderLabel": "Video coming soon",
     "points": [
       "Why Yuki — and why working inside the Visma group mattered to me",
@@ -180,6 +181,38 @@
       }
     ],
     "closing": "What I am looking for at Yuki is the chance to formalise that leadership — with a team that already works the way I believe software should be built."
+  },
+
+  "recommendations": {
+    "headline": "What colleagues say",
+    "items": [
+      {
+        "role": "Intern · 5mins.ai",
+        "relationship": "Reported to Nicolás directly",
+        "quote": "Nicolas was one of the most impactful persons I had the opportunity to work with at 5mins.ai. From the very beginning, he took the time to guide me, helping me integrate smoothly into the team and understand not only the technical aspects of our work but also the mindset behind it. His guidance helped shape my professional growth, and I always felt I could rely on him for honest advice and direction. I truly value the opportunity I had to learn from him, as his mentorship helped me build confidence and clarity in my role."
+      },
+      {
+        "role": "Head of HR Specialists · Visma Nmbrs",
+        "relationship": "Senior colleague",
+        "quote": "Nico was an important member of the Nmbrs development team. I especially appreciated him because he was an important team player to our own 'no managers, no rules' culture. Nico took part in a lot of different groups, taking full responsibility not only as a scrum-master, developer, but also in the Tech Learning and Development committee, the Salary committee and drove multiple other initiatives. He was always eager to help and participate in all the events. A techie who is aware how important company culture is and willing to put the money where his mouth is."
+      },
+      {
+        "role": "CIO · Abstracta",
+        "relationship": "Direct manager",
+        "quote": "Working with Nico was a great experience. He is a strong engineer that can code, test, deploy and automate tasks. While understanding what's under the hood he has very nice skills to lead a team following business needs and methodologies."
+      },
+      {
+        "role": "Co-founder & Chief Quality Officer · Abstracta",
+        "relationship": "Cross-team colleague",
+        "quote": "Nicolas was part of Abstracta for a couple of years, which I enjoyed working with him. He is very passionate not only about quality results, but also about quality in the process, addressing continuous improvement, looking for feedback, and working for generating great teams. Apart from his technical aptitudes, this is something I valued a lot from him: he enjoys enabling people to work better, learning and improving the way they work. He contributed a lot to build our culture in the company, organizing open spaces, retro meetings, social meetups within the team."
+      },
+      {
+        "role": "Senior Frontend Engineer · Abstracta",
+        "relationship": "Same team",
+        "quote": "Trabalhar com o Nicolás foi uma experiência bastante positiva. Além de ser dedicado ao seu trabalho e fazer o estar sempre focado nos resultados, é um profissional extremamente pró-ativo e participativo no que diz respeito à melhorar o produto e o ambiente de trabalho em si. Importante também mencionar a dedicação em busca de melhorias em sua vida profissional e pessoal. Por ultimo mas não menos importante, é uma pessoa carismática que faz o clima de trabalho ser mais leve e divertido, o que eu considero uma qualidade muito importante em qualquer profissional.",
+        "quoteTranslation": "Working with Nicolás was a very positive experience. In addition to being dedicated to his work and always staying focused on results, he is an extremely proactive and engaged professional when it comes to improving both the product and the work environment itself. It is also worth mentioning his dedication to improving himself professionally and personally, which led him to move into development and leave the country in search of growth. Last but not least, he is a charismatic person who makes the work atmosphere lighter and more enjoyable — something I consider a very important quality in any professional."
+      }
+    ]
   },
 
   "cv": {

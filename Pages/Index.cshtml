@@ -230,6 +230,59 @@
 
 
 <!-- ══════════════════════════════════════════════════════════════════════════
+     LINKEDIN RECOMMENDATIONS
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="recommendations" class="section section--tint" aria-labelledby="recommendations-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="recommendations-headline" class="section__headline">@c.Recommendations.Headline</h2>
+    </div>
+    <div class="rec-carousel-wrapper reveal">
+      <div class="rec-carousel" role="region" aria-label="Recommendations">
+        @foreach (var rec in c.Recommendations.Items)
+        {
+          <figure class="rec-card">
+            <blockquote class="rec-card__quote">@rec.Quote</blockquote>
+            <figcaption class="rec-card__meta">
+              <p class="rec-card__role">@rec.Role</p>
+              <p class="rec-card__relationship">@rec.Relationship</p>
+              @if (rec.QuoteTranslation != null)
+              {
+                <button class="rec-card__translate-btn"
+                        data-original="@rec.Quote"
+                        data-translation="@rec.QuoteTranslation"
+                        aria-label="Translate recommendation to English">
+                  Translate to English
+                </button>
+              }
+            </figcaption>
+          </figure>
+        }
+      </div>
+      <div class="rec-nav">
+        <button class="rec-nav__btn rec-nav__btn--prev" aria-label="Previous recommendation">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M10.06 3.47 5.53 8l4.53 4.53-.94.94L3.59 8l5.53-5.47.94.94Z"/></svg>
+        </button>
+        <div class="rec-nav__dots" role="tablist" aria-label="Recommendation pages">
+          @for (int i = 0; i < c.Recommendations.Items.Count; i++)
+          {
+            <button class="rec-nav__dot @(i == 0 ? "is-active" : "")"
+                    role="tab"
+                    aria-label="Recommendation @(i + 1) of @c.Recommendations.Items.Count"
+                    aria-selected="@(i == 0 ? "true" : "false")">
+            </button>
+          }
+        </div>
+        <button class="rec-nav__btn rec-nav__btn--next" aria-label="Next recommendation">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5.94 12.53 10.47 8 5.94 3.47l.94-.94L12.41 8l-5.53 5.47-.94-.94Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
      CV DOWNLOAD
      ══════════════════════════════════════════════════════════════════════════ -->
 <section id="cv" class="section section--tint" aria-labelledby="cv-headline">

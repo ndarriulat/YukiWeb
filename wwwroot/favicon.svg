@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <!-- TODO: Replace with your own favicon -->
-  <rect width="32" height="32" rx="8" fill="#1A6FC4"/>
+  <rect width="32" height="32" rx="8" fill="#000"/>
   <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle"
-        font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#fff">N</text>
+        font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#fff">ND</text>
 </svg>
