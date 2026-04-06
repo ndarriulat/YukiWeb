@@ -28,10 +28,10 @@ public class ContentDeserializationTests
     }
 
     [Fact]
-    public void Nav_HasBrandAndSixLinks()
+    public void Nav_HasBrandAndSevenLinks()
     {
         Assert.NotEmpty(Content.Nav.Brand);
-        Assert.Equal(6, Content.Nav.Links.Count);
+        Assert.Equal(7, Content.Nav.Links.Count);
         Assert.All(Content.Nav.Links, l => Assert.NotEmpty(l.Label));
         Assert.All(Content.Nav.Links, l => Assert.NotEmpty(l.Href));
     }
@@ -70,8 +70,7 @@ public class ContentDeserializationTests
         Assert.NotEmpty(Content.Video.Headline);
         Assert.Equal(3, Content.Video.Points.Count);
         Assert.All(Content.Video.Points, p => Assert.NotEmpty(p));
-        // EmbedUrl is intentionally null while video is pending
-        Assert.Null(Content.Video.EmbedUrl);
+        Assert.NotEmpty(Content.Video.EmbedUrl);
     }
 
     [Fact]

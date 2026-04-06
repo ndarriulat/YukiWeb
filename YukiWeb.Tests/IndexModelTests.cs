@@ -15,6 +15,7 @@ public class IndexModelTests
         Video: new("Video", null, "Coming soon", []),
         Experience: [],
         Leadership: new("Leadership", "Intro", [], "Closing"),
+        Recommendations: new("Recommendations", []),
         Cv: new("CV", "Body", "file.pdf", "Download"),
         Contact: new("Contact", "Body", "a@b.com", "linkedin.com", "github.com", "Note")
     );

@@ -27,7 +27,8 @@
       "Bash(sudo chown:*)",
       "Bash(dotnet /Users/Shared/Repos/YukiWeb/bin/Debug/net9.0/YukiWeb.dll)",
       "Bash(curl:*)",
-      "Bash(pkill -f \"dotnet run\")"
+      "Bash(pkill -f \"dotnet run\")",
+      "Bash(git -C /Users/Shared/Repos/YukiWeb log --oneline)"
     ]
   }
 }
