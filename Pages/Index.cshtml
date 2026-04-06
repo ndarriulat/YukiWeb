@@ -1,0 +1,301 @@
+@page
+@model IndexModel
+@using YukiWeb.Models
+
+@{
+    Layout = "_Layout";
+    var c = Model.Site;
+}
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     HERO
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="top" class="hero" aria-labelledby="hero-headline">
+  <div class="container">
+    <div class="hero__inner reveal">
+      <div class="hero__eyebrow" aria-hidden="true">
+        Application &middot; Lead Developer &middot; Visma | Yuki
+      </div>
+      <h1 id="hero-headline" class="hero__headline">@c.Hero.Headline</h1>
+      <p class="hero__subheadline">@c.Hero.Subheadline</p>
+      <div class="hero__ctas">
+        <a href="@c.Hero.PrimaryCta.Href" class="btn btn--primary btn--lg">
+          <svg class="btn__icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1Zm0 1.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Zm-1 3 4 2.5-4 2.5V5.5Z"/>
+          </svg>
+          @c.Hero.PrimaryCta.Label
+        </a>
+        <a href="/assets/cv/@c.Cv.FileName" download class="btn btn--ghost btn--lg">
+          <svg class="btn__icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 1a.75.75 0 0 1 .75.75v7.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V1.75A.75.75 0 0 1 8 1Zm-5 11.25h10a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1 0-1.5Z"/>
+          </svg>
+          @c.Hero.SecondaryCta.Label
+        </a>
+        <a href="@c.Hero.TertiaryCta.Href" class="btn btn--text">
+          @c.Hero.TertiaryCta.Label
+          <svg class="btn__icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M3.75 8a.75.75 0 0 1 .75-.75h6.19L8.47 5.03a.75.75 0 0 1 1.06-1.06l3 3a.75.75 0 0 1 0 1.06l-3 3a.75.75 0 1 1-1.06-1.06l2.22-2.22H4.5A.75.75 0 0 1 3.75 8Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     WHY YUKI
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="why-yuki" class="section section--alt" aria-labelledby="why-yuki-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="why-yuki-headline" class="section__headline">@c.WhyYuki.Headline</h2>
+      <p class="why-intro">@c.WhyYuki.Intro</p>
+    </div>
+    <div class="grid-2 reveal-group">
+      @foreach (var point in c.WhyYuki.Points)
+      {
+        <article class="why-card">
+          <div class="why-card__icon" aria-hidden="true">@point.Icon</div>
+          <h3 class="why-card__heading">@point.Heading</h3>
+          <p class="why-card__body">@point.Body</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     PROFESSIONAL SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="summary" class="section" aria-labelledby="summary-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="summary-headline" class="section__headline">@c.Summary.Headline</h2>
+      <p class="section__lead">@c.Summary.Lead</p>
+    </div>
+    <div class="grid-2 reveal-group">
+      @foreach (var pillar in c.Summary.Pillars)
+      {
+        <article class="pillar-card">
+          <h3 class="pillar-card__heading">@pillar.Heading</h3>
+          <p class="pillar-card__body">@pillar.Body</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     VIDEO INTRODUCTION
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="video" class="section section--tint" aria-labelledby="video-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="video-headline" class="section__headline">@c.Video.Headline</h2>
+    </div>
+    <div class="video-section__inner reveal">
+
+      <!-- Video embed / placeholder                                           -->
+      <!-- TODO: When ready, set "embedUrl" in content.json.                  -->
+      <!--   YouTube: https://www.youtube.com/embed/VIDEO_ID                  -->
+      <!--   Loom:    embed URL from the Loom share panel                     -->
+      <div class="video-container"
+           role="region"
+           aria-label="Video introduction">
+
+        @if (!string.IsNullOrWhiteSpace(c.Video.EmbedUrl))
+        {
+          <iframe src="@c.Video.EmbedUrl"
+                  title="Video introduction by Nicolás Darriulat"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        }
+        else
+        {
+          <div class="video-placeholder" aria-label="@c.Video.PlaceholderLabel">
+            <div class="video-placeholder__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <span class="video-placeholder__label">@c.Video.PlaceholderLabel</span>
+          </div>
+        }
+      </div>
+
+      <!-- What the video covers -->
+      <div class="video-points" aria-label="Topics covered in the video">
+        @for (int i = 0; i < c.Video.Points.Count; i++)
+        {
+          <div class="video-point">
+            <div class="video-point__marker" aria-hidden="true">@(i + 1)</div>
+            <p class="video-point__text">@c.Video.Points[i]</p>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     EXPERIENCE
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="experience" class="section section--alt" aria-labelledby="experience-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="experience-headline" class="section__headline">Experience</h2>
+    </div>
+
+    <div class="timeline">
+      @foreach (var item in c.Experience)
+      {
+        <div class="timeline__item reveal">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <article class="exp-card" aria-label="@item.Role at @item.Company">
+            <div class="exp-card__header">
+              <h3 class="exp-card__role">@item.Role</h3>
+              <span class="exp-card__period" aria-label="Period: @item.Period">@item.Period</span>
+            </div>
+            <p class="exp-card__company">@item.Company</p>
+            <p class="exp-card__summary">@item.Summary</p>
+
+            <div class="exp-card__cols">
+              @if (item.Technical.Any())
+              {
+                <div>
+                  <p class="exp-card__col-label">Technical</p>
+                  <ul class="exp-card__list" role="list">
+                    @foreach (var bullet in item.Technical)
+                    {
+                      <li class="exp-card__list-item">@bullet</li>
+                    }
+                  </ul>
+                </div>
+              }
+              @if (item.Leadership.Any())
+              {
+                <div>
+                  <p class="exp-card__col-label">Leadership &amp; delivery</p>
+                  <ul class="exp-card__list" role="list">
+                    @foreach (var bullet in item.Leadership)
+                    {
+                      <li class="exp-card__list-item">@bullet</li>
+                    }
+                  </ul>
+                </div>
+              }
+            </div>
+
+            <p class="exp-card__relevance">
+              <span class="exp-card__relevance-label">Why it matters for Yuki:</span>
+              @item.RelevanceToYuki
+            </p>
+          </article>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     LEADERSHIP & MENTORING
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="leadership" class="section" aria-labelledby="leadership-headline">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 id="leadership-headline" class="section__headline">@c.Leadership.Headline</h2>
+      <p class="leadership-intro">@c.Leadership.Intro</p>
+    </div>
+
+    <div class="leadership-grid reveal-group">
+      @foreach (var behavior in c.Leadership.Behaviors)
+      {
+        <article class="leadership-card">
+          <h3 class="leadership-card__heading">@behavior.Heading</h3>
+          <p class="leadership-card__body">@behavior.Body</p>
+        </article>
+      }
+    </div>
+
+    <blockquote class="leadership-closing reveal">
+      @c.Leadership.Closing
+    </blockquote>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     CV DOWNLOAD
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="cv" class="section section--tint" aria-labelledby="cv-headline">
+  <div class="container">
+    <div class="cv-block reveal">
+      <h2 id="cv-headline" class="cv-block__headline">@c.Cv.Headline</h2>
+      <p class="cv-block__body">@c.Cv.Body</p>
+      <div class="cv-block__actions">
+        <!-- TODO: Update fileName in content.json if you replace the CV file -->
+        <a href="/assets/cv/@c.Cv.FileName"
+           download
+           class="btn btn--primary btn--lg"
+           aria-label="Download CV as PDF">
+          <svg class="btn__icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 1a.75.75 0 0 1 .75.75v7.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V1.75A.75.75 0 0 1 8 1Zm-5 11.25h10a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1 0-1.5Z"/>
+          </svg>
+          @c.Cv.ButtonLabel
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     CONTACT
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section id="contact" class="section section--alt" aria-labelledby="contact-headline">
+  <div class="container">
+    <div class="contact-block reveal">
+      <h2 id="contact-headline" class="section__headline">@c.Contact.Headline</h2>
+      <p class="mt-4">@c.Contact.Body</p>
+      <p class="contact-block__note mt-2">@c.Contact.Note</p>
+
+      <div class="contact-links">
+        <a href="mailto:@c.Contact.Email"
+           class="contact-link"
+           aria-label="Send email to Nicolás">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M1.75 2h12.5A1.75 1.75 0 0 1 16 3.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2Zm10.94 2.06-4.69 3.523L3.31 4.06a.75.75 0 1 0-.87 1.22l5 3.75a.75.75 0 0 0 .87 0l5-3.75a.75.75 0 1 0-.87-1.22H12.69Z"/>
+          </svg>
+          @c.Contact.Email
+        </a>
+
+        <a href="@c.Contact.LinkedIn"
+           class="contact-link"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="LinkedIn profile (opens in new tab)">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146Zm4.943 12.248V6.169H2.542v7.225h2.401Zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016Zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4Z"/>
+          </svg>
+          LinkedIn
+        </a>
+
+        <a href="@c.Contact.GitHub"
+           class="contact-link"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="GitHub profile (opens in new tab)">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

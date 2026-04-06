@@ -1,0 +1,11 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   main.css — entry point. Import order matters.
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Font — loaded from Bunny Fonts (GDPR-safe, no Google) */
+@import url('https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap');
+
+@import '_variables.css';
+@import '_base.css';
+@import '_layout.css';
+@import '_components.css';

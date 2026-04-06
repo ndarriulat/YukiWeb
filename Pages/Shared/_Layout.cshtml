@@ -1,0 +1,42 @@
+@using YukiWeb.Models
+@inject SiteContent Content
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>@Content.Meta.Title</title>
+  <meta name="description" content="@Content.Meta.Description" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="@Content.Meta.OgTitle" />
+  <meta property="og:description" content="@Content.Meta.OgDescription" />
+  <meta property="og:locale"      content="en_GB" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary" />
+  <meta name="twitter:title"       content="@Content.Meta.OgTitle" />
+  <meta name="twitter:description" content="@Content.Meta.OgDescription" />
+
+  <!-- Favicon -->
+  <!-- TODO: Replace with your own favicon. Drop favicon.svg into wwwroot/ -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="~/css/main.css" asp-append-version="true" />
+</head>
+<body>
+
+  @await Html.PartialAsync("_Nav")
+
+  <main id="main-content">
+    @RenderBody()
+  </main>
+
+  @await Html.PartialAsync("_Footer")
+
+  <script src="~/js/main.js" asp-append-version="true" defer></script>
+</body>
+</html>

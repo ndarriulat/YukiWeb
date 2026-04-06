@@ -1,0 +1,36 @@
+@using YukiWeb.Models
+@inject SiteContent Content
+
+<nav class="nav" aria-label="Site navigation">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#top">@Content.Nav.Brand</a>
+
+    <!-- Desktop links -->
+    <ul class="nav__links" role="list">
+      @foreach (var link in Content.Nav.Links)
+      {
+        <li>
+          <a class="nav__link" href="@link.Href">@link.Label</a>
+        </li>
+      }
+    </ul>
+
+    <!-- Mobile toggle -->
+    <button class="nav__toggle"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    @foreach (var link in Content.Nav.Links)
+    {
+      <a class="nav__mobile-link" href="@link.Href">@link.Label</a>
+    }
+  </div>
+</nav>

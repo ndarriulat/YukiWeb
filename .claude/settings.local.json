@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet new webapp:*)",
+      "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/Models)",
+      "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/css)",
+      "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/js)",
+      "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/assets/cv)",
+      "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/assets/img)",
+      "Bash(dotnet build:*)"
+    ]
+  }
+}

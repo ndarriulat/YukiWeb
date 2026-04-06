@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "title": "Nicolás Darriulat | Lead Developer — Visma | Yuki",
+    "description": "Personal application microsite for the Lead Developer role at Visma | Yuki in Barcelona. 10+ years in .NET, Azure, and SaaS. Former Visma Nmbrs engineer.",
+    "ogTitle": "Nicolás Darriulat — Applying for Lead Developer at Visma | Yuki",
+    "ogDescription": "10+ years building payroll and AI-powered SaaS. C#/.NET Core, Azure, CI/CD. Former Visma Nmbrs. Looking to grow into team leadership at Yuki."
+  },
+
+  "nav": {
+    "brand": "Nicolás Darriulat",
+    "links": [
+      { "label": "Why Yuki",    "href": "#why-yuki" },
+      { "label": "Experience",  "href": "#experience" },
+      { "label": "Leadership",  "href": "#leadership" },
+      { "label": "Video",       "href": "#video" },
+      { "label": "CV",          "href": "#cv" },
+      { "label": "Contact",     "href": "#contact" }
+    ]
+  },
+
+  "hero": {
+    "headline": "Why I'm applying for Lead Developer at Visma | Yuki",
+    "subheadline": "Ten years of .NET engineering, payroll SaaS, and cross-functional teams. A chapter of that inside the Visma group. Now looking for the right place to keep building — hands-on — while growing into team leadership.",
+    "primaryCta":   { "label": "Watch introduction",  "href": "#video" },
+    "secondaryCta": { "label": "Download CV",          "href": "#cv" },
+    "tertiaryCta":  { "label": "Explore experience",   "href": "#experience" }
+  },
+
+  "whyYuki": {
+    "headline": "Why Yuki. Why now.",
+    "intro": "I am not applying to Yuki because it showed up in a job board. I am applying because I already know the culture.",
+    "points": [
+      {
+        "icon": "🏢",
+        "heading": "I know the Visma culture from the inside",
+        "body": "I spent several years at Visma Nmbrs, building payroll and HR SaaS in self-managed, cross-functional squads. The horizontal structure, the shared ownership, the trust between developers and product — that was the environment where I did some of my best work. Yuki shares that DNA."
+      },
+      {
+        "icon": "⚙️",
+        "heading": "The tech stack is exactly where I work",
+        "body": "C#/.NET Core, Azure, SQL Server, CI/CD, microservices. These are not technologies I have touched occasionally — they have been the core of my work for the last decade, including inside the Visma group."
+      },
+      {
+        "icon": "📈",
+        "heading": "I want to grow into the Lead Developer role, not grow out of engineering",
+        "body": "I am looking for a place where I can stay close to the code while taking more responsibility for the team around me. Mentoring, planning, removing blockers, shaping technical direction — Yuki's Lead Developer role is exactly that balance."
+      },
+      {
+        "icon": "🤝",
+        "heading": "Barcelona, and a culture that fits how I work",
+        "body": "I am based in Spain and I care about the environment as much as the role. Yuki's emphasis on autonomy, learning, open communication, and belonging is not a list of perks — it is how I already try to show up in any team."
+      }
+    ]
+  },
+
+  "summary": {
+    "headline": "What I bring",
+    "lead": "Ten years building production software. A chapter of that inside the Visma group. Engineering depth, product thinking, and a track record of helping teams grow.",
+    "pillars": [
+      {
+        "heading": ".NET engineering depth",
+        "body": "C#/.NET Core, Entity Framework Core, SQL Server, TypeScript, Azure, microservices, CI/CD. Built and shipped production SaaS across multiple domains."
+      },
+      {
+        "heading": "Payroll and SaaS product experience",
+        "body": "Developed payroll and HR software at Visma Nmbrs and AI-powered tools at 5Mins.ai. Comfortable working at the intersection of engineering and product."
+      },
+      {
+        "heading": "Cross-functional collaboration",
+        "body": "Worked closely with product managers, designers, and support teams. Translated business requirements into technical decisions — and back again."
+      },
+      {
+        "heading": "Hands-on leadership",
+        "body": "Scrum Master while remaining a full contributing engineer. Mentoring through code reviews and 1:1s. Running knowledge-sharing sessions. Coordinating delivery without losing technical ownership."
+      }
+    ]
+  },
+
+  "video": {
+    "headline": "A short introduction",
+    "embedUrl": null,
+    "placeholderLabel": "Video coming soon",
+    "points": [
+      "Why Yuki — and why working inside the Visma group mattered to me",
+      "Why now — where I am in my career and what I'm looking for",
+      "Why me — what I would bring to the team on day one"
+    ]
+  },
+
+  "experience": [
+    {
+      "role": "Technical Project Manager / .NET Developer",
+      "company": "5Mins.ai",
+      "period": "2023 – Present",
+      "summary": "Leading cross-functional delivery across web and mobile platforms at an AI-powered microlearning SaaS.",
+      "technical": [
+        "Built an ASP.NET Core internal platform merging support, customer success, and sales data to track customer health and inform the product roadmap",
+        "Developed AI agents using Claude Code to improve internal workflows, championing AI-assisted development company-wide",
+        "Worked closely with engineers on API design and integration decisions across web and mobile"
+      ],
+      "leadership": [
+        "Translated product goals into technical tasks, coordinating delivery across multiple platforms",
+        "Mentored developers through regular code reviews and 1:1s",
+        "Supported technical growth and problem-solving within the engineering team"
+      ],
+      "relevanceToYuki": "Demonstrates hands-on .NET development alongside product and delivery leadership — exactly the balance Yuki's Lead Developer role requires."
+    },
+    {
+      "role": "Full Stack .NET Developer / Scrum Master",
+      "company": "Visma Nmbrs",
+      "period": "2018 – 2022",
+      "summary": "Developed and maintained payroll and HR SaaS inside the Visma group, working in self-managed, cross-functional squads.",
+      "technical": [
+        "Developed and maintained payroll SaaS using C#/.NET Core, TypeScript, and SQL Server",
+        "Contributed to a monolith-to-microservices migration enabling independent scaling and multiple daily deployments",
+        "Worked with Azure DevOps CI/CD pipelines, improving reliability and deployment automation across services"
+      ],
+      "leadership": [
+        "Acted as Scrum Master for development squads while remaining a full contributing engineer",
+        "Organised knowledge-sharing sessions to raise the technical bar across teams",
+        "Embraced Visma's horizontal culture: developers sharing ownership of decisions and outcomes"
+      ],
+      "relevanceToYuki": "Direct experience inside the Visma group, building the same type of SaaS with the same stack. I know how Visma teams work — and I thrived in it."
+    },
+    {
+      "role": "Full Stack .NET Developer",
+      "company": "Abstracta",
+      "period": "2016 – 2018",
+      "summary": "Built desktop and web applications and helped establish CI/CD practices while taking on informal technical leadership.",
+      "technical": [
+        "Built desktop and web applications using .NET Core and WPF",
+        "Set up and maintained GitLab CI/CD pipelines, improving build reliability and deployment frequency"
+      ],
+      "leadership": [
+        "Conducted user requirement interviews and translated them into technical direction",
+        "Coordinated task distribution across the team as informal technical lead"
+      ],
+      "relevanceToYuki": "Early evidence of technical leadership instinct — taking ownership of delivery and coordination without a formal title."
+    },
+    {
+      "role": "QA Automation Engineer",
+      "company": "Abstracta",
+      "period": "2014 – 2016",
+      "summary": "Designed and maintained automated UI test suites using Java and Selenium, building foundational software engineering discipline.",
+      "technical": [
+        "Designed and maintained automated UI tests using Java and Selenium"
+      ],
+      "leadership": [],
+      "relevanceToYuki": "Foundation in software quality and test automation — a mindset that still shapes how I approach production code."
+    }
+  ],
+
+  "leadership": {
+    "headline": "Leadership in practice",
+    "intro": "I have not always held a formal \"Lead Developer\" title. But the work of a lead is something I have been doing for years.",
+    "behaviors": [
+      {
+        "heading": "Mentoring through 1:1s",
+        "body": "Regular one-to-ones with developers to unblock problems, discuss technical growth, and support career development — not as a manager, but as a senior peer."
+      },
+      {
+        "heading": "Code review as teaching",
+        "body": "Code reviews focused not just on correctness but on raising the level of the team — explaining trade-offs, suggesting approaches, leaving context."
+      },
+      {
+        "heading": "Facilitating planning",
+        "body": "Acted as Scrum Master while staying a full engineering contributor. Ran sprint planning, facilitated retrospectives, and helped the team stay focused without micromanaging."
+      },
+      {
+        "heading": "Removing blockers",
+        "body": "Translating between product and engineering, catching integration risks early, unblocking cross-team dependencies — the invisible work of a lead."
+      },
+      {
+        "heading": "Knowledge sharing",
+        "body": "Organised technical sessions at Visma Nmbrs to raise the bar across teams. Championed AI-assisted development at 5Mins.ai to accelerate the whole team, not just myself."
+      },
+      {
+        "heading": "Self-managed teams",
+        "body": "Built and maintained software in teams with no top-down command structure. Shared ownership, peer accountability, and trust between engineers and product."
+      }
+    ],
+    "closing": "What I am looking for at Yuki is the chance to formalise that leadership — with a team that already works the way I believe software should be built."
+  },
+
+  "cv": {
+    "headline": "Prefer to read the PDF?",
+    "body": "The CV covers the full picture — dates, titles, and technical detail — exactly as submitted with this application.",
+    "fileName": "nicolas-darriulat-cv.pdf",
+    "buttonLabel": "Download CV"
+  },
+
+  "contact": {
+    "headline": "Let's talk",
+    "body": "I would be happy to discuss the role, answer any questions, or simply have a conversation about .NET, teams, and Yuki.",
+    "email": "nicolasd92@gmail.com",
+    "linkedIn": "https://linkedin.com/in/ndarriulat",
+    "gitHub": "https://github.com/ndarriulat",
+    "note": "I am based in Spain and available for a conversation at your convenience."
+  }
+}
