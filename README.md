@@ -58,24 +58,6 @@ Edit any value there and refresh. No recompile needed in development (`dotnet wa
 
 ---
 
-## Deploying to Vercel
-
-> **Note:** Vercel does not natively support ASP.NET Core. The recommended alternatives for a .NET 9 web app are:
->
-> - **Azure App Service** — natural fit for a .NET project, free tier available
-> - **Railway** — simple Docker-based deployment, good free tier
-> - **Render** — similar to Railway, supports Dockerfile
->
-> To deploy on any of these, you can use the included Dockerfile approach or publish with:
->
-> ```bash
-> dotnet publish -c Release -o ./publish
-> ```
->
-> If you do want Vercel, a community adapter exists (`vercel-dotnet`) but it requires additional configuration and is not officially supported.
-
----
-
 ## Project structure
 
 ```
