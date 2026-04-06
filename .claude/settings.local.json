@@ -8,7 +8,11 @@
       "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/js)",
       "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/assets/cv)",
       "Bash(mkdir -p /Users/Personal/Documents/YukiWeb/wwwroot/assets/img)",
-      "Bash(dotnet build:*)"
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet format:*)",
+      "Bash(dotnet run:*)"
     ]
   }
 }

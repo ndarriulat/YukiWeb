@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("YukiWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+218ee228c7e8b25d99b998a9619f9e608965e9ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("YukiWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("YukiWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
