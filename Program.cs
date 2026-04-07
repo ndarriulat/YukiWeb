@@ -1,9 +1,12 @@
 using System.Text.Json;
+using YukiWeb.Middleware;
 using YukiWeb.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddRazorPages();
+builder.Services.AddHttpClient("geo", client =>
+    client.Timeout = TimeSpan.FromSeconds(5));
 
 // Load content.json once at startup and register as a singleton
 var contentPath = Path.Combine(builder.Environment.ContentRootPath, "content.json");
@@ -24,6 +27,7 @@ if (!app.Environment.IsDevelopment())
 
 app.UseStaticFiles();
 app.UseRouting();
+app.UseMiddleware<VisitorLoggingMiddleware>();
 app.MapRazorPages();
 
 app.Run();

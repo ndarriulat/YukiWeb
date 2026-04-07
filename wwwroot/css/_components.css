@@ -37,7 +37,7 @@
 }
 
 .nav__brand {
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   font-weight: var(--weight-semibold);
   color: var(--color-text-primary);
   letter-spacing: -0.01em;
@@ -720,7 +720,7 @@
 .rec-card::before {
   content: '\201C';
   position: absolute;
-  top: -8px;
+  top: var(--space-4);
   left: var(--space-6);
   font-size: 6rem;
   line-height: 1;
