@@ -21,7 +21,7 @@
 
   "hero": {
     "headline": "Why I'm applying for Lead Developer at Visma | Yuki",
-    "subheadline": "Ten years of .NET engineering, payroll SaaS, and cross-functional teams. A chapter of that inside the Visma group. Now looking for the right place to keep building — hands-on — while growing into team leadership.",
+    "subheadline": "Ten years of .NET engineering, payroll SaaS, and cross-functional teams. A chapter of that inside the Visma group. Now looking for the right place to keep building, hands-on, while growing into team leadership.",
     "primaryCta":   { "label": "Watch introduction",  "href": "#video" },
     "secondaryCta": { "label": "Download CV",          "href": "#cv" },
     "tertiaryCta":  { "label": "Explore experience",   "href": "#experience" }
@@ -34,22 +34,22 @@
       {
         "icon": "🏢",
         "heading": "I know the Visma culture from the inside",
-        "body": "I spent several years at Visma Nmbrs, building payroll and HR SaaS in self-managed, cross-functional squads. The horizontal structure, the shared ownership, the trust between developers and product — that was the environment where I did some of my best work. Yuki shares that DNA."
+        "body": "I spent several years at Visma Nmbrs, building payroll and HR SaaS in self-managed, cross-functional squads. The horizontal structure, the shared ownership, the trust between developers and product. That was the environment where I did some of my best work. Yuki shares that DNA."
       },
       {
         "icon": "⚙️",
         "heading": "The tech stack is exactly where I work",
-        "body": "C#/.NET Core, Azure, SQL Server, CI/CD, microservices. These are not technologies I have touched occasionally — they have been the core of my work for the last decade, including inside the Visma group."
+        "body": "C#/.NET Core, Azure, SQL Server, CI/CD, microservices. These are not technologies I have touched occasionally. They have been the core of my work for the last decade, including inside the Visma group."
       },
       {
         "icon": "📈",
         "heading": "I want to grow into the Lead Developer role, not grow out of engineering",
-        "body": "I am looking for a place where I can stay close to the code while taking more responsibility for the team around me. Mentoring, planning, removing blockers, shaping technical direction — Yuki's Lead Developer role is exactly that balance."
+        "body": "I am looking for a place where I can stay close to the code while taking more responsibility for the team around me. Mentoring, planning, removing blockers, shaping technical direction, and Yuki's Lead Developer role is exactly that balance."
       },
       {
         "icon": "🤝",
-        "heading": "Barcelona, and a culture that fits how I work",
-        "body": "I am based in Spain and I care about the environment as much as the role. Yuki's emphasis on autonomy, learning, open communication, and belonging is not a list of perks — it is how I already try to show up in any team."
+        "heading": "Spain, and a culture that fits how I work",
+        "body": "I am based in Spain and I care about the environment as much as the role. Yuki's emphasis on autonomy, learning, open communication, and belonging is not a list of perks. It is how I already try to show up in any team."
       }
     ]
   },
@@ -68,7 +68,7 @@
       },
       {
         "heading": "Cross-functional collaboration",
-        "body": "Worked closely with product managers, designers, and support teams. Translated business requirements into technical decisions — and back again."
+        "body": "Worked closely with product managers, designers, and support teams. Translated business requirements into technical decisions, and technical constraints back into product terms."
       },
       {
         "heading": "Hands-on leadership",
@@ -82,9 +82,9 @@
     "embedUrl": "https://www.loom.com/embed/b0f413a058714a3ba2f8c2c82c2ed89f",
     "placeholderLabel": "Video coming soon",
     "points": [
-      "Why Yuki — and why working inside the Visma group mattered to me",
-      "Why now — where I am in my career and what I'm looking for",
-      "Why me — what I would bring to the team on day one"
+      "Why Yuki, and why working inside the Visma group mattered to me",
+      "Why now, and where I am in my career and what I'm looking for",
+      "Why me, and what I would bring to the team on day one"
     ]
   },
 
@@ -104,7 +104,7 @@
         "Mentored developers through regular code reviews and 1:1s",
         "Supported technical growth and problem-solving within the engineering team"
       ],
-      "relevanceToYuki": "Demonstrates hands-on .NET development alongside product and delivery leadership — exactly the balance Yuki's Lead Developer role requires."
+      "relevanceToYuki": "Demonstrates hands-on .NET development alongside product and delivery leadership, exactly the balance Yuki's Lead Developer role requires."
     },
     {
       "role": "Full Stack .NET Developer / Scrum Master",
@@ -121,7 +121,7 @@
         "Organised knowledge-sharing sessions to raise the technical bar across teams",
         "Embraced Visma's horizontal culture: developers sharing ownership of decisions and outcomes"
       ],
-      "relevanceToYuki": "Direct experience inside the Visma group, building the same type of SaaS with the same stack. I know how Visma teams work — and I thrived in it."
+      "relevanceToYuki": "Direct experience inside the Visma group, building the same type of SaaS with the same stack. I know how Visma teams work, and I thrived in it."
     },
     {
       "role": "Full Stack .NET Developer",
@@ -136,7 +136,7 @@
         "Conducted user requirement interviews and translated them into technical direction",
         "Coordinated task distribution across the team as informal technical lead"
       ],
-      "relevanceToYuki": "Early evidence of technical leadership instinct — taking ownership of delivery and coordination without a formal title."
+      "relevanceToYuki": "Early evidence of technical leadership instinct, taking ownership of delivery and coordination without a formal title."
     },
     {
       "role": "QA Automation Engineer",
@@ -147,7 +147,7 @@
         "Designed and maintained automated UI tests using Java and Selenium"
       ],
       "leadership": [],
-      "relevanceToYuki": "Foundation in software quality and test automation — a mindset that still shapes how I approach production code."
+      "relevanceToYuki": "Foundation in software quality and test automation, a mindset that still shapes how I approach production code."
     }
   ],
 
@@ -157,11 +157,11 @@
     "behaviors": [
       {
         "heading": "Mentoring through 1:1s",
-        "body": "Regular one-to-ones with developers to unblock problems, discuss technical growth, and support career development — not as a manager, but as a senior peer."
+        "body": "Regular one-to-ones with developers to unblock problems, discuss technical growth, and support career development."
       },
       {
         "heading": "Code review as teaching",
-        "body": "Code reviews focused not just on correctness but on raising the level of the team — explaining trade-offs, suggesting approaches, leaving context."
+        "body": "Code reviews focused not just on correctness but on raising the level of the team, explaining trade-offs, suggesting approaches, and leaving context."
       },
       {
         "heading": "Facilitating planning",
@@ -169,7 +169,7 @@
       },
       {
         "heading": "Removing blockers",
-        "body": "Translating between product and engineering, catching integration risks early, unblocking cross-team dependencies — the invisible work of a lead."
+        "body": "Translating between product and engineering, catching integration risks early, and unblocking cross-team dependencies. The work that does not show up in a commit history."
       },
       {
         "heading": "Knowledge sharing",
@@ -180,7 +180,7 @@
         "body": "Built and maintained software in teams with no top-down command structure. Shared ownership, peer accountability, and trust between engineers and product."
       }
     ],
-    "closing": "What I am looking for at Yuki is the chance to formalise that leadership — with a team that already works the way I believe software should be built."
+    "closing": "What I am looking for at Yuki is the chance to formalise that leadership, with a team that already works the way I believe software should be built."
   },
 
   "recommendations": {
@@ -217,7 +217,7 @@
 
   "cv": {
     "headline": "Prefer to read the PDF?",
-    "body": "The CV covers the full picture — dates, titles, and technical detail — exactly as submitted with this application.",
+    "body": "The CV covers the full picture: dates, titles, and technical detail, exactly as submitted with this application.",
     "fileName": "nicolas-darriulat-cv.pdf",
     "buttonLabel": "Download CV"
   },
